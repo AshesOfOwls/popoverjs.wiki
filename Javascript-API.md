@@ -6,11 +6,15 @@ The popover element
 <dl>
   <dt>example</dt>
   <dd>
-    ```document.bo
+    ```document.body.querySelector('.example')```
   </dd>
-  <dt>values</dt>
+  <dt>type</dt>
   <dd>
-    The popover element which will be positioned.
+    DOM Node
+  </dd>
+  <dt>default</dt>
+  <dd>
+    null
   </dd>
 </dl>
 
