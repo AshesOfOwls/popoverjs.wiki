@@ -1,5 +1,10 @@
 ## Options
 
+<dl>
+  <dt>*popoverElement</dt>
+  <dd>Is something people use sometimes.</dd>
+</dl>
+
 | Option | Description | Values | Example | Default
 |:--- |:--- | --- | --- | --- |
 | popoverElement* | The popover element | HTML Node | `document.body.querySelector('.example')`
