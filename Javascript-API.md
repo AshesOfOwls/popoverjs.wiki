@@ -6,7 +6,7 @@ The popover element
 <dl>
   <dt>example</dt>
   <dd>
-    `document.body.querySelector('.example')`
+    document.body.querySelector('.example')
   </dd>
   <dt>type</dt>
   <dd>
