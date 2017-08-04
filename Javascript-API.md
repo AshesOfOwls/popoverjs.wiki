@@ -7,6 +7,7 @@
 | triggerElement | The trigger element | HTML Node | `document.body.querySelector('.example')`
 | constraints | The list of boundaries that will be used for positioning. | Array | ```[{ popover: 'top left', attachment: 'right center' }, { popover: 'bottom center', attachment: 'top right' }]```
 | showOn | The event on the trigger for which to show the popover on. | String | HTML Event such as: `'click'`, `'mouseenter'`, `'mouseleave'`, etc.
+| hideOn | The event on which to hide the popover on. | String | HTML Event such as: `'click'`, `'mouseenter'`, `'mouseleave'` **OR** `'documentClick'`
 
 
 #### popoverElement
