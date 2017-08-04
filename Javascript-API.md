@@ -1,7 +1,7 @@
 ## Options
 
-| Option | Description | Values | Example
-|:--- |:--- | --- | --- |
+| Option | Description | Values | Example | Default
+|:--- |:--- | --- | --- | --- |
 | popoverElement* | The popover element | HTML Node | `document.body.querySelector('.example')`
 | attachmentElement* | The attachment element | HTML Node | `document.body.querySelector('.example')`
 | triggerElement | The trigger element | HTML Node | `document.body.querySelector('.example')`
