@@ -1,8 +1,25 @@
-## Options
+# Options
+
+## popoverElement
+The popover element
 
 <dl>
-  <dt>*popoverElement</dt>
-  <dd>Is something people use sometimes.</dd>
+  <dt>example</dt>
+  <dd>
+    ```document.bo
+  </dd>
+  <dt>values</dt>
+  <dd>
+    The popover element which will be positioned.
+  </dd>
+</dl>
+
+#### triggerElement
+<dl>
+  <dt>popoverElement</dt>
+  <dd>
+    The popover element which will be positioned.
+  </dd>
 </dl>
 
 | Option | Description | Values | Example | Default
